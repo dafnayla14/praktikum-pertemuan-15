@@ -1,14 +1,14 @@
 <template>
-  <div>
-    <h1>Praktikum Web Service</h1>
-
-    <nav>
-      <router-link to="/">Daftar User</router-link> |
-      <router-link to="/create">Tambah User</router-link>
-    </nav>
-
-    <hr>
-
-    <router-view />
-  </div>
+  <router-view />
 </template>
+
+<script setup>
+</script>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#fff8fb;
+}
+</style>
